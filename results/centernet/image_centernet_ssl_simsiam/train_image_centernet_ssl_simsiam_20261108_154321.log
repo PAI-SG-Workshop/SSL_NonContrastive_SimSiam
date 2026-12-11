@@ -1,12 +1,12 @@
-Log file     : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/logs/train_image_centernet_ssl_simsiam_20261108_154321.log
+Log file     : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/logs/train_image_centernet_ssl_simsiam_20261108_154321.log
 ================================================================
  IMAGE centernet_ssl_simsiam  |  train
 ================================================================
 Device       : cuda
 Profile      : OD-Small v1.1  seed=777  img_size=608
 Parameters   : 14,434,489
-SSL backbone : /home/minsoogo/SSL_Wave1/runs/ssl_simsiam/backbone_final.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
-Pretrained   : /home/minsoogo/SSL_Wave1/runs/ssl_simsiam/backbone_final.pth
+SSL backbone : ~/SSL_Wave1/runs/ssl_simsiam/backbone_final.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
+Pretrained   : ~/SSL_Wave1/runs/ssl_simsiam/backbone_final.pth
 Recipe       : controlled
 Train images : 4096
 Batches/epoch: 2048  (micro batch 2 x accum 4 = effective 8)
@@ -35,7 +35,7 @@ IMAGE centernet_ssl_simsiam | epoch 01/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 01/30 | ████████████████████████ 2048/2048 100% | loss 17.568 | 22.2 it/s | left 00:00 | total left 44:30
 Epoch 01 done  loss=17.5681  time=92.1s  conf_obj=0.0743  conf_noobj=0.0354  cls_acc=2.8038
 Elapsed 0.03 h  |  ETA for remaining 29 epoch(s): 0.74 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 02/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 3.020 | 21.7 it/s | left 01:29 | total left 45:27
 IMAGE centernet_ssl_simsiam | epoch 02/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.990 | 22.1 it/s | left 01:23 | total left 44:42
@@ -60,7 +60,7 @@ IMAGE centernet_ssl_simsiam | epoch 02/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 02/30 | ████████████████████████ 2048/2048 100% | loss 2.702 | 22.3 it/s | left 00:00 | total left 42:49
 Epoch 02 done  loss=2.7020  time=91.8s  conf_obj=0.1217  conf_noobj=0.0094  cls_acc=2.8679
 Elapsed 0.05 h  |  ETA for remaining 28 epoch(s): 0.72 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 03/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.519 | 21.9 it/s | left 01:29 | total left 43:39
 IMAGE centernet_ssl_simsiam | epoch 03/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.472 | 22.1 it/s | left 01:23 | total left 43:10
@@ -85,7 +85,7 @@ IMAGE centernet_ssl_simsiam | epoch 03/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 03/30 | ████████████████████████ 2048/2048 100% | loss 2.418 | 22.3 it/s | left 00:00 | total left 41:22
 Epoch 03 done  loss=2.4182  time=92.0s  conf_obj=0.1486  conf_noobj=0.0063  cls_acc=3.1222
 Elapsed 0.08 h  |  ETA for remaining 27 epoch(s): 0.69 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 04/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.383 | 21.7 it/s | left 01:29 | total left 42:21
 IMAGE centernet_ssl_simsiam | epoch 04/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.329 | 22.0 it/s | left 01:24 | total left 41:44
@@ -110,7 +110,7 @@ IMAGE centernet_ssl_simsiam | epoch 04/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 04/30 | ████████████████████████ 2048/2048 100% | loss 2.309 | 22.3 it/s | left 00:00 | total left 39:51
 Epoch 04 done  loss=2.3086  time=92.0s  conf_obj=0.1610  conf_noobj=0.0051  cls_acc=3.3301
 Elapsed 0.10 h  |  ETA for remaining 26 epoch(s): 0.66 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 05/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.293 | 21.8 it/s | left 01:29 | total left 40:39
 IMAGE centernet_ssl_simsiam | epoch 05/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.285 | 22.1 it/s | left 01:23 | total left 40:03
@@ -135,7 +135,7 @@ IMAGE centernet_ssl_simsiam | epoch 05/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 05/30 | ████████████████████████ 2048/2048 100% | loss 2.253 | 22.3 it/s | left 00:00 | total left 38:18
 Epoch 05 done  loss=2.2531  time=92.0s  conf_obj=0.1655  conf_noobj=0.0044  cls_acc=3.3218
 Elapsed 0.13 h  |  ETA for remaining 25 epoch(s): 0.64 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_simsiam | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.8 it/s | left 00:06
 IMAGE centernet_ssl_simsiam | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 75.7 it/s | left 00:04
@@ -185,7 +185,7 @@ Z               0.0000  0.0000  0.0000  0.0000     190       2
 mean            0.0014  0.0062  0.0121  0.0312
 Inference speed incl. post-process: 161.3 img/s
 Eval curve   : epoch 5  ap50=0.0014
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
 
 IMAGE centernet_ssl_simsiam | epoch 06/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.199 | 21.7 it/s | left 01:29 | total left 39:17
 IMAGE centernet_ssl_simsiam | epoch 06/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.212 | 21.9 it/s | left 01:24 | total left 38:43
@@ -210,7 +210,7 @@ IMAGE centernet_ssl_simsiam | epoch 06/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 06/30 | ████████████████████████ 2048/2048 100% | loss 2.197 | 22.3 it/s | left 00:00 | total left 36:48
 Epoch 06 done  loss=2.1968  time=92.1s  conf_obj=0.1712  conf_noobj=0.0042  cls_acc=4.1686
 Elapsed 0.16 h  |  ETA for remaining 24 epoch(s): 0.63 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 07/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.087 | 21.7 it/s | left 01:29 | total left 37:45
 IMAGE centernet_ssl_simsiam | epoch 07/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.096 | 21.9 it/s | left 01:24 | total left 37:11
@@ -235,7 +235,7 @@ IMAGE centernet_ssl_simsiam | epoch 07/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 07/30 | ████████████████████████ 2048/2048 100% | loss 1.981 | 22.2 it/s | left 00:00 | total left 35:20
 Epoch 07 done  loss=1.9807  time=92.2s  conf_obj=0.1932  conf_noobj=0.0040  cls_acc=7.5941
 Elapsed 0.18 h  |  ETA for remaining 23 epoch(s): 0.61 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 08/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.906 | 21.7 it/s | left 01:29 | total left 36:08
 IMAGE centernet_ssl_simsiam | epoch 08/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.899 | 22.0 it/s | left 01:24 | total left 35:32
@@ -260,7 +260,7 @@ IMAGE centernet_ssl_simsiam | epoch 08/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 08/30 | ████████████████████████ 2048/2048 100% | loss 1.858 | 22.2 it/s | left 00:00 | total left 33:46
 Epoch 08 done  loss=1.8582  time=92.1s  conf_obj=0.2128  conf_noobj=0.0035  cls_acc=9.6333
 Elapsed 0.21 h  |  ETA for remaining 22 epoch(s): 0.58 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 09/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.797 | 21.7 it/s | left 01:29 | total left 34:33
 IMAGE centernet_ssl_simsiam | epoch 09/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.806 | 22.0 it/s | left 01:24 | total left 34:02
@@ -285,7 +285,7 @@ IMAGE centernet_ssl_simsiam | epoch 09/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 09/30 | ████████████████████████ 2048/2048 100% | loss 1.796 | 22.2 it/s | left 00:00 | total left 32:15
 Epoch 09 done  loss=1.7961  time=92.2s  conf_obj=0.2243  conf_noobj=0.0033  cls_acc=10.3561
 Elapsed 0.24 h  |  ETA for remaining 21 epoch(s): 0.55 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 10/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.752 | 21.8 it/s | left 01:29 | total left 32:49
 IMAGE centernet_ssl_simsiam | epoch 10/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.769 | 22.0 it/s | left 01:23 | total left 32:22
@@ -310,7 +310,7 @@ IMAGE centernet_ssl_simsiam | epoch 10/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 10/30 | ████████████████████████ 2048/2048 100% | loss 1.753 | 22.2 it/s | left 00:00 | total left 30:43
 Epoch 10 done  loss=1.7530  time=92.2s  conf_obj=0.2329  conf_noobj=0.0031  cls_acc=11.0399
 Elapsed 0.26 h  |  ETA for remaining 20 epoch(s): 0.52 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_simsiam | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.3 it/s | left 00:05
 IMAGE centernet_ssl_simsiam | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 78.8 it/s | left 00:03
@@ -360,7 +360,7 @@ Z               0.0130  0.0182  0.1128  0.0789     190     133
 mean            0.0410  0.0583  0.0553  0.1373
 Inference speed incl. post-process: 166.0 img/s
 Eval curve   : epoch 10  ap50=0.0410
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
 
 IMAGE centernet_ssl_simsiam | epoch 11/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.732 | 21.6 it/s | left 01:30 | total left 31:31
 IMAGE centernet_ssl_simsiam | epoch 11/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.751 | 21.9 it/s | left 01:24 | total left 31:01
@@ -385,7 +385,7 @@ IMAGE centernet_ssl_simsiam | epoch 11/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 11/30 | ████████████████████████ 2048/2048 100% | loss 1.705 | 22.2 it/s | left 00:00 | total left 29:12
 Epoch 11 done  loss=1.7051  time=92.3s  conf_obj=0.2400  conf_noobj=0.0030  cls_acc=12.1936
 Elapsed 0.29 h  |  ETA for remaining 19 epoch(s): 0.50 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 12/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.714 | 21.6 it/s | left 01:30 | total left 30:00
 IMAGE centernet_ssl_simsiam | epoch 12/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.697 | 21.9 it/s | left 01:24 | total left 29:26
@@ -410,7 +410,7 @@ IMAGE centernet_ssl_simsiam | epoch 12/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 12/30 | ████████████████████████ 2048/2048 100% | loss 1.650 | 22.2 it/s | left 00:00 | total left 27:40
 Epoch 12 done  loss=1.6504  time=92.3s  conf_obj=0.2490  conf_noobj=0.0029  cls_acc=13.8019
 Elapsed 0.32 h  |  ETA for remaining 18 epoch(s): 0.48 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 13/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.599 | 21.7 it/s | left 01:29 | total left 28:17
 IMAGE centernet_ssl_simsiam | epoch 13/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.597 | 21.9 it/s | left 01:24 | total left 27:51
@@ -435,7 +435,7 @@ IMAGE centernet_ssl_simsiam | epoch 13/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 13/30 | ████████████████████████ 2048/2048 100% | loss 1.579 | 22.2 it/s | left 00:00 | total left 26:08
 Epoch 13 done  loss=1.5785  time=92.3s  conf_obj=0.2642  conf_noobj=0.0028  cls_acc=17.4526
 Elapsed 0.34 h  |  ETA for remaining 17 epoch(s): 0.45 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 14/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.566 | 21.8 it/s | left 01:29 | total left 26:34
 IMAGE centernet_ssl_simsiam | epoch 14/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.539 | 22.0 it/s | left 01:24 | total left 26:14
@@ -460,7 +460,7 @@ IMAGE centernet_ssl_simsiam | epoch 14/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 14/30 | ████████████████████████ 2048/2048 100% | loss 1.514 | 22.2 it/s | left 00:00 | total left 24:34
 Epoch 14 done  loss=1.5137  time=92.2s  conf_obj=0.2795  conf_noobj=0.0027  cls_acc=20.0278
 Elapsed 0.37 h  |  ETA for remaining 16 epoch(s): 0.42 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 15/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.473 | 21.7 it/s | left 01:29 | total left 25:05
 IMAGE centernet_ssl_simsiam | epoch 15/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.480 | 22.0 it/s | left 01:24 | total left 24:42
@@ -485,7 +485,7 @@ IMAGE centernet_ssl_simsiam | epoch 15/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 15/30 | ████████████████████████ 2048/2048 100% | loss 1.467 | 22.2 it/s | left 00:00 | total left 23:03
 Epoch 15 done  loss=1.4667  time=92.3s  conf_obj=0.2921  conf_noobj=0.0027  cls_acc=22.9727
 Elapsed 0.39 h  |  ETA for remaining 15 epoch(s): 0.39 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_simsiam | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.2 it/s | left 00:05
 IMAGE centernet_ssl_simsiam | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 78.7 it/s | left 00:03
@@ -535,7 +535,7 @@ Z               0.1593  0.2164  0.1430  0.6526     190     867
 mean            0.1392  0.1638  0.1310  0.3059
 Inference speed incl. post-process: 166.2 img/s
 Eval curve   : epoch 15  ap50=0.1392
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
 
 IMAGE centernet_ssl_simsiam | epoch 16/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.458 | 21.6 it/s | left 01:30 | total left 23:38
 IMAGE centernet_ssl_simsiam | epoch 16/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.442 | 21.9 it/s | left 01:24 | total left 23:13
@@ -560,7 +560,7 @@ IMAGE centernet_ssl_simsiam | epoch 16/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 16/30 | ████████████████████████ 2048/2048 100% | loss 1.411 | 22.2 it/s | left 00:00 | total left 21:30
 Epoch 16 done  loss=1.4106  time=92.2s  conf_obj=0.3069  conf_noobj=0.0028  cls_acc=26.2768
 Elapsed 0.42 h  |  ETA for remaining 14 epoch(s): 0.37 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 17/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.345 | 21.7 it/s | left 01:29 | total left 21:58
 IMAGE centernet_ssl_simsiam | epoch 17/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.321 | 21.9 it/s | left 01:24 | total left 21:37
@@ -585,7 +585,7 @@ IMAGE centernet_ssl_simsiam | epoch 17/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 17/30 | ████████████████████████ 2048/2048 100% | loss 1.327 | 22.2 it/s | left 00:00 | total left 19:59
 Epoch 17 done  loss=1.3265  time=92.3s  conf_obj=0.3265  conf_noobj=0.0030  cls_acc=30.8897
 Elapsed 0.45 h  |  ETA for remaining 13 epoch(s): 0.34 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 18/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.316 | 21.7 it/s | left 01:29 | total left 20:23
 IMAGE centernet_ssl_simsiam | epoch 18/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.317 | 22.0 it/s | left 01:24 | total left 20:02
@@ -610,7 +610,7 @@ IMAGE centernet_ssl_simsiam | epoch 18/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 18/30 | ████████████████████████ 2048/2048 100% | loss 1.285 | 22.2 it/s | left 00:00 | total left 18:28
 Epoch 18 done  loss=1.2845  time=92.4s  conf_obj=0.3400  conf_noobj=0.0030  cls_acc=34.9198
 Elapsed 0.48 h  |  ETA for remaining 12 epoch(s): 0.32 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 19/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.213 | 21.7 it/s | left 01:29 | total left 18:49
 IMAGE centernet_ssl_simsiam | epoch 19/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.214 | 21.9 it/s | left 01:24 | total left 18:31
@@ -635,7 +635,7 @@ IMAGE centernet_ssl_simsiam | epoch 19/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 19/30 | ████████████████████████ 2048/2048 100% | loss 1.215 | 22.2 it/s | left 00:00 | total left 16:53
 Epoch 19 done  loss=1.2151  time=92.1s  conf_obj=0.3583  conf_noobj=0.0027  cls_acc=39.5609
 Elapsed 0.50 h  |  ETA for remaining 11 epoch(s): 0.29 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 20/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.196 | 21.7 it/s | left 01:29 | total left 17:14
 IMAGE centernet_ssl_simsiam | epoch 20/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.191 | 21.9 it/s | left 01:24 | total left 16:57
@@ -660,7 +660,7 @@ IMAGE centernet_ssl_simsiam | epoch 20/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 20/30 | ████████████████████████ 2048/2048 100% | loss 1.177 | 22.2 it/s | left 00:00 | total left 15:21
 Epoch 20 done  loss=1.1773  time=92.2s  conf_obj=0.3717  conf_noobj=0.0026  cls_acc=42.1211
 Elapsed 0.53 h  |  ETA for remaining 10 epoch(s): 0.26 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_simsiam | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.1 it/s | left 00:05
 IMAGE centernet_ssl_simsiam | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 78.8 it/s | left 00:03
@@ -710,7 +710,7 @@ Z               0.2443  0.2624  0.2305  0.3895     190     321
 mean            0.3254  0.3399  0.2278  0.4848
 Inference speed incl. post-process: 166.7 img/s
 Eval curve   : epoch 20  ap50=0.3254
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
 
 IMAGE centernet_ssl_simsiam | epoch 21/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.142 | 21.8 it/s | left 01:29 | total left 15:36
 IMAGE centernet_ssl_simsiam | epoch 21/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.149 | 22.0 it/s | left 01:23 | total left 15:21
@@ -735,7 +735,7 @@ IMAGE centernet_ssl_simsiam | epoch 21/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 21/30 | ████████████████████████ 2048/2048 100% | loss 1.129 | 22.3 it/s | left 00:00 | total left 13:48
 Epoch 21 done  loss=1.1293  time=92.0s  conf_obj=0.3839  conf_noobj=0.0024  cls_acc=45.5421
 Elapsed 0.56 h  |  ETA for remaining 9 epoch(s): 0.24 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 22/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.095 | 21.7 it/s | left 01:29 | total left 14:03
 IMAGE centernet_ssl_simsiam | epoch 22/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.091 | 22.0 it/s | left 01:24 | total left 13:48
@@ -760,7 +760,7 @@ IMAGE centernet_ssl_simsiam | epoch 22/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 22/30 | ████████████████████████ 2048/2048 100% | loss 1.083 | 22.2 it/s | left 00:00 | total left 12:16
 Epoch 22 done  loss=1.0833  time=92.1s  conf_obj=0.3969  conf_noobj=0.0024  cls_acc=47.8300
 Elapsed 0.58 h  |  ETA for remaining 8 epoch(s): 0.21 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 23/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.067 | 21.7 it/s | left 01:29 | total left 12:28
 IMAGE centernet_ssl_simsiam | epoch 23/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.065 | 22.0 it/s | left 01:23 | total left 12:14
@@ -785,7 +785,7 @@ IMAGE centernet_ssl_simsiam | epoch 23/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 23/30 | ████████████████████████ 2048/2048 100% | loss 1.078 | 22.2 it/s | left 00:00 | total left 10:44
 Epoch 23 done  loss=1.0780  time=92.1s  conf_obj=0.4033  conf_noobj=0.0023  cls_acc=48.8720
 Elapsed 0.61 h  |  ETA for remaining 7 epoch(s): 0.19 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 24/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.032 | 21.7 it/s | left 01:29 | total left 10:54
 IMAGE centernet_ssl_simsiam | epoch 24/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.043 | 22.0 it/s | left 01:23 | total left 10:41
@@ -810,7 +810,7 @@ IMAGE centernet_ssl_simsiam | epoch 24/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 24/30 | ████████████████████████ 2048/2048 100% | loss 1.035 | 22.3 it/s | left 00:00 | total left 09:11
 Epoch 24 done  loss=1.0350  time=92.0s  conf_obj=0.4137  conf_noobj=0.0022  cls_acc=51.9864
 Elapsed 0.63 h  |  ETA for remaining 6 epoch(s): 0.16 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 25/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.994 | 21.8 it/s | left 01:29 | total left 09:19
 IMAGE centernet_ssl_simsiam | epoch 25/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.003 | 22.0 it/s | left 01:23 | total left 09:08
@@ -835,7 +835,7 @@ IMAGE centernet_ssl_simsiam | epoch 25/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 25/30 | ████████████████████████ 2048/2048 100% | loss 1.014 | 22.3 it/s | left 00:00 | total left 07:40
 Epoch 25 done  loss=1.0136  time=92.0s  conf_obj=0.4225  conf_noobj=0.0021  cls_acc=52.8516
 Elapsed 0.66 h  |  ETA for remaining 5 epoch(s): 0.13 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_simsiam | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.5 it/s | left 00:05
 IMAGE centernet_ssl_simsiam | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 78.9 it/s | left 00:03
@@ -885,7 +885,7 @@ Z               0.4346  0.4467  0.3037  0.6474     190     405
 mean            0.4789  0.4841  0.2336  0.6218
 Inference speed incl. post-process: 166.4 img/s
 Eval curve   : epoch 25  ap50=0.4789
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/eval_curve.json
 
 IMAGE centernet_ssl_simsiam | epoch 26/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.012 | 21.7 it/s | left 01:29 | total left 07:48
 IMAGE centernet_ssl_simsiam | epoch 26/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.995 | 21.9 it/s | left 01:24 | total left 07:37
@@ -910,7 +910,7 @@ IMAGE centernet_ssl_simsiam | epoch 26/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 26/30 | ████████████████████████ 2048/2048 100% | loss 0.988 | 22.2 it/s | left 00:00 | total left 06:08
 Epoch 26 done  loss=0.9876  time=92.3s  conf_obj=0.4314  conf_noobj=0.0020  cls_acc=55.1653
 Elapsed 0.69 h  |  ETA for remaining 4 epoch(s): 0.11 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 27/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.983 | 21.7 it/s | left 01:29 | total left 06:12
 IMAGE centernet_ssl_simsiam | epoch 27/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.990 | 22.0 it/s | left 01:23 | total left 06:02
@@ -935,7 +935,7 @@ IMAGE centernet_ssl_simsiam | epoch 27/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 27/30 | ████████████████████████ 2048/2048 100% | loss 0.967 | 22.2 it/s | left 00:00 | total left 04:36
 Epoch 27 done  loss=0.9669  time=92.1s  conf_obj=0.4385  conf_noobj=0.0021  cls_acc=56.4561
 Elapsed 0.72 h  |  ETA for remaining 3 epoch(s): 0.08 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 28/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.976 | 21.8 it/s | left 01:29 | total left 04:37
 IMAGE centernet_ssl_simsiam | epoch 28/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.966 | 22.0 it/s | left 01:23 | total left 04:29
@@ -960,7 +960,7 @@ IMAGE centernet_ssl_simsiam | epoch 28/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 28/30 | ████████████████████████ 2048/2048 100% | loss 0.946 | 22.3 it/s | left 00:00 | total left 03:03
 Epoch 28 done  loss=0.9464  time=92.0s  conf_obj=0.4462  conf_noobj=0.0021  cls_acc=58.0391
 Elapsed 0.74 h  |  ETA for remaining 2 epoch(s): 0.05 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 29/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.904 | 21.8 it/s | left 01:29 | total left 03:03
 IMAGE centernet_ssl_simsiam | epoch 29/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.901 | 22.1 it/s | left 01:23 | total left 02:56
@@ -985,7 +985,7 @@ IMAGE centernet_ssl_simsiam | epoch 29/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 29/30 | ████████████████████████ 2048/2048 100% | loss 0.926 | 22.3 it/s | left 00:00 | total left 01:32
 Epoch 29 done  loss=0.9261  time=92.1s  conf_obj=0.4544  conf_noobj=0.0022  cls_acc=59.7257
 Elapsed 0.77 h  |  ETA for remaining 1 epoch(s): 0.03 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 IMAGE centernet_ssl_simsiam | epoch 30/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.925 | 21.8 it/s | left 01:29
 IMAGE centernet_ssl_simsiam | epoch 30/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.901 | 22.0 it/s | left 01:23
@@ -1010,12 +1010,12 @@ IMAGE centernet_ssl_simsiam | epoch 30/30 | ████████████
 IMAGE centernet_ssl_simsiam | epoch 30/30 | ████████████████████████ 2048/2048 100% | loss 0.899 | 22.2 it/s | left 00:00
 Epoch 30 done  loss=0.8986  time=92.1s  conf_obj=0.4629  conf_noobj=0.0022  cls_acc=60.9858
 Elapsed 0.79 h  |  ETA for remaining 0 epoch(s): 0.00 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_last.pth
 
 Training time: 47.6 min
 Peak VRAM    : 0.98 GB
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_e030.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/checkpoints/image_centernet_ssl_simsiam_fl36_e030.pth
 ================================================================
  IMAGE centernet_ssl_simsiam  |  test evaluation after training
 ================================================================
@@ -1066,4 +1066,4 @@ Y               0.7817  0.7623  0.2283  0.8485     198     736
 Z               0.7275  0.6944  0.3839  0.8789     190     435
 mean            0.5826  0.5696  0.2802  0.6947
 Inference speed incl. post-process: 164.3 img/s
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/test_after_train_20261108_163117.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_simsiam/eval/test_after_train_20261108_163117.json
